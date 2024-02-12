@@ -1,4 +1,4 @@
-Welcome to the Past Studies Comparison Wiki
+# Welcome to the Past Studies Comparison Wiki
 
 ## Meetings
 
